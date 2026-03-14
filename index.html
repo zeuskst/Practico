@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MultiVentas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<header class="barra-superior">
+  <div class="logo">
+    <span>MULTI</span><span>VENTAS</span>
+  </div>
+  <div class="barra-busqueda">
+    <input type="text" placeholder="Search for products"/>
+    <button><i class="fas fa-search"></i></button>
+  </div>
+  <div class="atencion-cliente">
+    <span>Servicio al cliente</span>
+    <strong>+52 9616112345</strong>
+  </div>
+</header>
+
+
+<nav>
+  <div class="nav-categoria">
+    <i class="fas fa-bars"></i> Categorías <i class="fas fa-chevron-down" style="font-size:11px"></i>
+  </div>
+  <div class="nav-enlaces">
+    <a href="#">Inicio</a>
+    <a href="#">Tienda</a>
+    <a href="#">Galería</a>
+    <a href="#">Nosotros</a>
+    <a href="#">Contacto</a>
+  </div>
+  <div class="nav-iconos">
+    <a href="#" style="position:relative">
+      <i class="far fa-heart"></i>
+      <span class="badge">0</span>
+    </a>
+    <a href="#" style="position:relative">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="badge">0</span>
+    </a>
+  </div>
+</nav>
+
+
+<section class="heroe">
+<div class="heroe-principal">
+  <div class="carrusel" id="carousel">
+
+    
+    <div class="diapositiva activa">
+      <img src="img/carrusel-1.jpg" alt="Moda Femenina"/>
+      <div class="heroe-solapamiento">
+        <h1>Moda Masculina</h1>
+        <p>Encuentra lo mas top para caballeros.</p>
+        <a href="#" class="btn-contorno">Comprar</a>
+      </div>
+    </div>
+
+    
+    <div class="diapositiva">
+      <img src="img/carrusel-2.jpg" alt="Slide 2"/>
+      <div class="heroe-solapamiento">
+        <h1>Moda Femenina</h1>
+        <p>Lorem rebum magna amet lorem magna erat diam stet. Sadips duo stet amet amet ndiam elitr ipsum diam</p>
+        <a href="#" class="btn-contorno">Comprar</a>
+      </div>
+    </div>
+
+    
+    <div class="diapositiva">
+      <img src="img/carrusel-3.jpg" alt="Slide 3"/>
+      <div class="heroe-solapamiento">
+        <h1>Estilo Único</h1>
+        <p>Encuentra prendas exclusivas que reflejan tu personalidad y te hacen destacar.</p>
+        <a href="#" class="btn-contorno">Comprar</a>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <button class="btn-carrusel anterior" onclick="moveSlide(-1)">&#10094;</button>
+  <button class="btn-carrusel siguiente" onclick="moveSlide(1)">&#10095;</button>
+
+  
+  <div class="puntos-deslizador">
+    <div class="punto" onclick="goToSlide(0)"></div>
+    <div class="punto activo" onclick="goToSlide(1)"></div>
+    <div class="punto" onclick="goToSlide(2)"></div>
+  </div>
+</div>
+
+  
+  <div class="heroe-lateral">
+    <div class="heroe-banner">
+      <img src="img/oferta-1.jpg" alt="Ofertas de temporada"/>
+      <div class="banner-solapamiento">
+        <span class="etiqueta-ahorro">AHORRA 20%</span>
+        <h3>Ofertas de temporada</h3>
+        <a href="#" class="btn-amarillo">Comprar</a>
+      </div>
+    </div>
+    <div class="heroe-banner">
+
+      <img src="img/oferta-2.jpg" alt="Ofertas especiales"/>
+      <div class="banner-solapamiento">
+        <span class="etiqueta-ahorro">AHORRA 30%</span>
+        <h3>Ofertas especiales</h3>
+        <a href="#" class="btn-amarillo">Comprar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="caracteristicas">
+  <div class="tarjeta-caracteristica">
+    <i class="fas fa-check"></i>
+    <span>Mejora calidad</span>
+  </div>
+  <div class="tarjeta-caracteristica">
+    <i class="fas fa-truck"></i>
+    <span>Envío gratis</span>
+  </div>
+  <div class="tarjeta-caracteristica">
+    <i class="fas fa-exchange-alt"></i>
+    <span>Devolución de 30 días</span>
+  </div>
+  <div class="tarjeta-caracteristica">
+    <i class="fas fa-headset"></i>
+    <span>Soporte 24/7</span>
+  </div>
+</div>
+
+
+<section class="section">
+  <h2 class="titulo-seccion">Categorías</h2>
+  <div class="malla-categorias">
+
+    <div class="tarjeta-categoria">
+      <img class="cat-imagen" src="img/cat-1.jpg" alt="Ropa"/>
+      <div>
+        <div class="cat-nombre">Ropa</div>
+        <div class="cat-cantidad">100 Productos</div>
+      </div>
+    </div>
+
+    <div class="tarjeta-categoria">
+      <img class="cat-imagen" src="img/cat-2.jpg" alt="Electrónica"/>
+      <div>
+        <div class="cat-nombre">Electrónica</div>
+        <div class="cat-cantidad">100 Productos</div>
+      </div>
+    </div>
+
+    <div class="tarjeta-categoria">
+    
+      <img class="cat-imagen" src="img/cat-3.jpg" alt="Calzado"/>
+      <div>
+        <div class="cat-nombre">Calzado</div>
+        <div class="cat-cantidad">100 Productos</div>
+      </div>
+    </div>
+
+    <div class="tarjeta-categoria">
+      
+      <img class="cat-imagen" src="img/cat-4.jpg" alt="Belleza"/>
+      <div>
+        <div class="cat-nombre">Belleza</div>
+        <div class="cat-cantidad">100 Productos</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section" style="background:var(--gray-bg);">
+  <h2 class="titulo-seccion">Productos Destacado</h2>
+  <div class="malla-productos">
+
+    <div class="tarjeta-producto">
+   
+      <img class="producto-imagen" src="img/product-1.jpg" alt="Camara fotografica Canon"/>
+      <div class="producto-info">
+        <div class="producto-nombre"><a href="#">Camara fotografica Canon</a></div>
+        <div class="prices">
+          <span class="precio-nuevo">$12,500.00</span>
+          <span class="precio-antiguo">$15,000.00</span>
+        </div>
+        <div>
+          <span class="stars">★★★★★</span>
+          <span class="conteo-resenas">(99)</span>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="tarjeta-producto">
+    
+
+      <img class="producto-imagen" src="img/product-2.jpg" alt="Blusa azul"/>
+      <div class="producto-info">
+        <div class="producto-nombre"><a href="#" style="color:var(--yellow)">Blusa azul</a></div>
+        <div class="prices">
+          <span class="precio-nuevo">$250.00</span>
+          <span class="precio-antiguo">$400.00</span>
+        </div>
+        <div>
+          <span class="stars">★★★★<span class="gray">★</span></span>
+          <span class="conteo-resenas">(99)</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="tarjeta-producto">
+      <img class="producto-imagen" src="img/product-3.jpg" alt="Lampara de mesa"/>
+      <div class="producto-info">
+        <div class="producto-nombre"><a href="#">Lampara de mesa</a></div>
+        <div class="prices">
+          <span class="precio-nuevo">$1,250.00</span>
+          <span class="precio-antiguo">$2,300.00</span>
+        </div>
+        <div>
+          <span class="stars">★★★★<span class="gray">★</span></span>
+          <span class="conteo-resenas">(99)</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="tarjeta-producto">
+    
+      <img class="producto-imagen" src="img/product-4.jpg" alt="Tenis Nike"/>
+      <div class="producto-info">
+        <div class="producto-nombre"><a href="#">Tenis Nike</a></div>
+        <div class="prices">
+          <span class="precio-nuevo">$799.00</span>
+          <span class="precio-antiguo">$993.00</span>
+        </div>
+        <div>
+          <span class="stars">★★★<span class="gray">★★</span></span>
+          <span class="conteo-resenas">(99)</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  <div class="malla-footer">
+
+   
+    <div>
+      <h4>Contáctanos</h4>
+      <p>Ubica nuestra tienda física en</p>
+      <div class="item-contacto"><i class="fas fa-map-marker-alt"></i> Av. central No. 123</div>
+      <div class="item-contacto"><i class="fas fa-envelope"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a8c1c6cec7e8dcc1cdc6ccc986cbc7c5">info@tienda.com</a></div>
+      <div class="item-contacto"><i class="fas fa-phone"></i> +52 961 61 12345</div>
+    </div>
+
+    <div>
+      <h4>Menú</h4>
+      <ul class="menu-footer">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Tienda</a></li>
+        <li><a href="#">Galería</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Nuestras Redes Sociales</h4>
+      <div class="iconos-sociales">
+        <a href="#" class="icono-social redes-tw"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="icono-social redes-fb"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="icono-social redes-li"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="icono-social redes-ig"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="pie-footer">
+    © <a href="#">Domain</a>. Todos los derechos reservados. Diseñado by Yael Armando López Domínguez
+</div>
+
+</footer>
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll('.diapositiva');
+  const dots   = document.querySelectorAll('.punto');
+
+  function showSlide(n) {
+    slides[current].classList.remove('activa');
+    dots[current].classList.remove('activo');
+    current = (n + slides.length) % slides.length;
+    slides[current].classList.add('activa');
+    dots[current].classList.add('activo');
+  }
+
+  function moveSlide(dir) { showSlide(current + dir); }
+  function goToSlide(n)   { showSlide(n); }
+
+</script>
+</body>
